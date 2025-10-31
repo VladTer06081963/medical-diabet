@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diabetes Tracker</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <style>
+      :root { color-scheme: light dark; }
+      body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: #0b0b0c; color: #eaeaea; }
+      .container { max-width: 1100px; margin: 0 auto; padding: 16px; }
+      a { color: inherit; }
+      .card { background: #121214; border: 1px solid #222; border-radius: 12px; padding: 16px; }
+      .row { display: flex; flex-wrap: wrap; gap: 16px; }
+      .col { flex: 1; min-width: 280px; }
+      .btn { padding: 10px 14px; border-radius: 8px; border: 1px solid #333; background: #1b1b1f; color: #eaeaea; cursor: pointer; }
+      .btn.primary { background: #2563eb; border-color: #1e40af; }
+      .btn:disabled { opacity: .6; cursor: not-allowed; }
+      input, select, textarea { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #333; background: #0f0f12; color: #eaeaea; }
+      label { display: block; font-size: 12px; opacity: .8; margin-bottom: 6px; }
+      .error { color: #ef4444; font-size: 12px; margin-top: 4px; }
+      table { width: 100%; border-collapse: collapse; }
+      th, td { border-bottom: 1px solid #222; padding: 8px; text-align: left; font-size: 14px; }
+      .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; border: 1px solid #333; }
+      .tag { font-size: 12px; opacity: .85; }
+      .highlight-red { background: rgba(239,68,68,.15); color: #fecaca; }
+      .highlight-orange { background: rgba(245,158,11,.15); color: #fde68a; }
+      .kpi { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+      .kpi .card { padding: 12px; }
+      .muted { opacity: .75; }
+      .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+      .grid2 { display: grid; grid-template-columns: repeat(2,1fr); gap: 12px; }
+      @media (max-width: 700px) { .grid2 { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="src/main.jsx"></script>
+  </body>
+</html>

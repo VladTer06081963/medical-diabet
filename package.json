@@ -1,0 +1,24 @@
+{
+  "name": "medical-diabet",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Diabetes Tracker - web app for monitoring glucose and blood pressure with exports and analytics",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "echo 'no linter configured'"
+  },
+  "dependencies": {
+    "clipboard-copy": "^4.0.1",
+    "date-fns": "^3.6.0",
+    "papaparse": "^5.5.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
